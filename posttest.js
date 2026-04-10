@@ -1,0 +1,1 @@
+window.location.href = "quiz.html?mode=post";
