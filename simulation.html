@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stock Simulation - Mind Over Markets</title>
+  <link rel="stylesheet" href="css/simulation.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <h1>📈 Stock Market Simulation</h1>
+    <p>Practice trading with dummy money (No real money involved)</p>
+  </header>
+
+  <main class="container">
+
+    <!-- Balance + Profit -->
+    <section class="stats">
+      <div class="card">
+        <h3>💰 Balance</h3>
+        <p id="balance">₹100000</p>
+      </div>
+
+      <div class="card">
+        <h3>📊 Portfolio Value</h3>
+        <p id="portfolioValue">₹0</p>
+      </div>
+
+      <div class="card">
+        <h3>📉 Profit / Loss</h3>
+        <p id="profitLoss">₹0</p>
+      </div>
+    </section>
+
+    <!-- Stocks Table -->
+    <section class="box">
+      <h2>Live Stocks (Dummy Prices)</h2>
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Stock</th>
+            <th>Price</th>
+            <th>Change</th>
+            <th>Buy</th>
+            <th>Sell</th>
+          </tr>
+        </thead>
+        <tbody id="stocksBody"></tbody>
+      </table>
+    </section>
+
+    <!-- Portfolio -->
+    <section class="box">
+      <h2>Your Portfolio</h2>
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Stock</th>
+            <th>Qty</th>
+            <th>Avg Buy</th>
+            <th>Current</th>
+            <th>Value</th>
+          </tr>
+        </thead>
+        <tbody id="portfolioBody">
+          <tr><td colspan="5">No stocks bought yet.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Reset -->
+    <section class="resetBox">
+      <button id="resetBtn">🔄 Reset Simulation</button>
+    </section>
+
+  </main>
+
+  <script type="module" src="js/simulation.js"></script>
+</body>
+</html>

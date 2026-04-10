@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<div class="container">
+  <div class="card">
+    <h1>Dashboard</h1>
+    <p id="userInfo">Loading...</p>
+
+    <div class="nav">
+      <!-- Pre-Test -->
+      <a href="quiz.html?mode=pre">Pre-Test</a>
+
+      <!-- Lessons -->
+      <a href="lessons.html">Lessons</a>
+
+      <!-- Post-Test (Corrected) -->
+      <a href="quiz.html?mode=post">Post-Test</a>
+
+      <!-- Other Pages -->
+      <a href="simulation.html">Simulation</a>
+      <a href="analytics.html">Analytics</a>
+      <a href="admin.html">Admin Dashboard</a>
+    </div>
+
+    <button id="logoutBtn">Logout</button>
+  </div>
+</div>
+
+<script type="module" src="js/dashboard.js"></script>
+</body>
+</html>
